@@ -1,0 +1,30 @@
+# 🌍 Mundo (NUNCA versionar)
+world/
+world_nether/
+world_the_end/
+
+# 🧠 Dados dinâmicos do servidor
+logs/
+cache/
+usercache.json
+version_history.json
+
+# 📦 Bibliotecas geradas automaticamente
+libraries/
+versions/
+
+# 🧩 Cache e lixo de runtime
+*.lock
+*.log
+
+# 💾 Plugins 
+
+plugins/
+
+# 🧪 backups locais (vão pro MEGA, não pro GitHub)
+backups/
+*.zip
+
+# 🖥️ sistema
+.DS_Store
+Thumbs.db
